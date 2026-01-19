@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+:root{
+  --themeColor1: #ff7474;
+  --fontColor: #fff;
+  --themeColor2: #c6e9f4;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+}
+
+header{
+  background-color: var(--themeColor1);
+  height: 50px;
+}
+
+nav{
+  text-align: center;
+  color: var(--fontColor);
+}
+
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 50px);
+}
+
+.container{
+  box-shadow: 5px 5px 10px var(--themeColor2);
+  border-radius: 20px;
+  padding: 20px;
+  background-color: var(--themeColor1);
+}
+
+.container h2{
+  text-align: center;
+  color: var(--fontColor);
+}
+
+.input-container{
+  padding: 15px;
+  position: relative;
+}
+
+.input-container input{
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.input-container input:focus{
+  outline: 1px solid var(--themeColor2);
+}
+
+.input-container label{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 0.8rem;
+}
+
+.output-container{
+  padding: 20px 10px;
+}
+
+#output{
+  font-size: 0.9rem;
+  color: var(--fontColor);
+}
+
+#refreshBtn{
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  background-color: var(--themeColor2);
+  color: var(--themeColor1);
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather | Home</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Weather App</h1>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <h2>Check Weather</h2>
+      <div class="input-container">
+        <input type="text" id="cityName" list="data-list" placeholder="Enter City Name..." oninput="getList(this.value)">
+        <datalist id="data-list"></datalist>
+      </div>
+      <div class="output-container">
+        <div id="output"></div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js">
+  </script>
+</body>
+</html>
