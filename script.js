@@ -31,7 +31,7 @@ async function getList(location) {
 
 async function getData(city) {
 
-  let url = `http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`;
+  let url = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`;
 
   try{
     let response = await fetch(url);
